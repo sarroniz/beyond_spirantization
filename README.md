@@ -41,8 +41,10 @@ The values are raw. Section 2 of the paper explains how each measure was taken. 
 
 Keep the CSV and the notebook in the same folder and run the cells in order. You need Python 3 with numpy, pandas, scipy, statsmodels, scikit-learn, matplotlib and seaborn. With a different version of scikit-learn, a few Random Forest values may change in the last decimal.
 
-## License
+## Terms of use
 
-CC BY 4.0. If you use the data, please cite the paper.
+I'm sharing the data and code so that the results in the paper can be checked and reproduced. You're welcome to download them and rerun the analyses for that purpose. Please don't use the data for other studies or publications without asking me first.
+
+© 2026 Santiago Arróniz. All rights reserved.
 
 Questions: Santiago Arróniz (sarroniz@unr.edu)
